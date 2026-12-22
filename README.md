@@ -44,3 +44,14 @@ When a navigation is blocked, the browser should notify developers through two c
 ## Security and Privacy Considerations
 
 The intervention report delivered to the primary main frame uses a static message and, when triggered by a descendant iframe, only appends the `id` and `src` attributes from the primary main frame's own `<iframe>` element (stripped of credentials and fragments). No post redirect URLs, target URLs, or nested cross origin frame URLs are exposed.
+
+## Chrome-Specific FAQ
+
+**1. How does Chrome define an "ad script"?**
+An ad script is any script whose URL matches a rule in Chrome's public [filter list](https://github.com/chromium/chromium-ads-detection) or that was loaded while an ad script was on the JavaScript stack. See [Ad detection in Chrome](https://developer.chrome.com/docs/ads/detection) for details, or inspect detected ad scripts and their provenance in Chrome DevTools under [Application > Ads](https://developer.chrome.com/docs/devtools/application/ads).
+
+**2. What if an ad legitimately needs to navigate the top level page?**
+Initiate the navigation synchronously in response to a user gesture (such as a click), before user activation is consumed by another action like opening a new tab.
+
+**3. Will this intervention be enabled by default?**
+Yes, after a gradual rollout to monitor for breakage and gather feedback.
