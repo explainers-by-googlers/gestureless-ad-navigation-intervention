@@ -39,7 +39,7 @@
 1. What happens when a document that uses your feature gets disconnected?
     * No change in behavior.
 1. Does your spec define when and how new kinds of errors should be raised?
-    * Blocked navigations are canceled and emit a Reporting API Intervention Report (`id: "AdScriptNavigationIntervention"`) along with a console error and DevTools issue. No new JavaScript exception types are introduced.
+    * Blocked navigations are canceled and emit a Reporting API Intervention Report (`id: "GesturelessAdNavigationIntervention"`) along with a console error and DevTools issue. No new JavaScript exception types are introduced.
 1. Does your feature allow sites to learn about the user's use of assistive technology?
     * No.
 1. What should this questionnaire have asked?
