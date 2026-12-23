@@ -38,7 +38,7 @@ The intervention should not apply to:
 
 When a navigation is blocked, the browser should notify developers through two channels:
 
-- **[Reporting API](https://www.w3.org/TR/reporting-1/) and Console**: Queue an [Intervention Report](https://wicg.github.io/intervention-reporting/) with `id: "AdScriptNavigationIntervention"` and log an error to the console. Deliver the report to the initiating frame and, if different, to the primary main frame (including the direct child iframe's `id` and `src` attributes when applicable).
+- **[Reporting API](https://www.w3.org/TR/reporting-1/) and Console**: Queue an [Intervention Report](https://wicg.github.io/intervention-reporting/) with `id: "GesturelessAdNavigationIntervention"` and log an error to the console. Deliver the report to the initiating frame and, if different, to the primary main frame (including the direct child iframe's `id` and `src` attributes when applicable).
 - **Developer Tools**: Surface an issue pointing to the initiating frame and the script location (URL, line, and column) that triggered the navigation.
 
 ## Security and Privacy Considerations
